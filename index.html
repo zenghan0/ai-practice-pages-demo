@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Web 练习清单</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card hero">
+        <p class="eyebrow">Full Stack Practice</p>
+        <h1>AI Web 练习清单</h1>
+        <p class="intro">
+          这是一个 Next.js + TypeScript + Prisma + SQLite 的全栈练习项目
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>技术栈</h2>
+        <div class="tag-list" aria-label="技术栈">
+          <span>Next.js</span>
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>API Routes</span>
+          <span>Prisma</span>
+          <span>SQLite</span>
+          <span>GitHub</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>当前功能</h2>
+        <ul class="feature-grid">
+          <li>任务添加</li>
+          <li>任务编辑</li>
+          <li>任务删除</li>
+          <li>完成/未完成</li>
+          <li>生成今日复盘</li>
+          <li>保存复盘历史</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>数据流</h2>
+        <p class="flow">
+          前端页面 <span>→</span> 后端 API <span>→</span> Prisma
+          <span>→</span> SQLite 数据库 <span>→</span> 返回前端
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>静态模拟任务列表</h2>
+        <ul class="task-list">
+          <li>
+            <span class="status done">完成</span>
+            <span>学习 Next.js 页面结构</span>
+          </li>
+          <li>
+            <span class="status done">完成</span>
+            <span>用 API Routes 创建任务接口</span>
+          </li>
+          <li>
+            <span class="status pending">未完成</span>
+            <span>整理项目 README 和展示页</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>静态模拟复盘历史</h2>
+        <div class="history-list">
+          <article>
+            <p>
+              你今天一共有 5 个任务，完成了 4 个，完成率 80%。今天完成度很高，说明执行力不错，可以继续保持。
+            </p>
+            <span>完成率：80% · 示例时间：2026/06/14 12:00</span>
+          </article>
+          <article>
+            <p>
+              你今天一共有 6 个任务，完成了 3 个，完成率 50%。今天有推进，但还有一些任务没完成，明天可以减少任务数量。
+            </p>
+            <span>完成率：50% · 示例时间：2026/06/13 18:30</span>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        这是 GitHub Pages 静态展示版，不包含后端 API 和数据库运行功能。
+      </footer>
+    </main>
+  </body>
+</html>
